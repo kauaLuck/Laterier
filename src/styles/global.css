@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+:root {
+  --color-red-v2: #8B1E2D;
+  --color-black-v2: #120F11;
+  --color-white-v2: #FBF9F7;
+  --color-caramelo-claro: #D8A47F;
+  --color-cinza: #645D5C;
+  --color-black: #0E0C0D;
+
+  --font-title: 'Noto Serif', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --font-size-h1: 48px;
+  --font-size-h2: 34px;
+  --font-size-h3: 32px;
+  --font-size-h4: 26px;
+  --font-size-h5: 24px;
+  --font-size-body: 19px;
+  --font-size-body-v2: 16px;
+  --font-size-button: 14px;
+
+   --font-height-h1: 56px;
+  --font-height-h2: 42px;
+  --font-height-h3: 40px;
+  --font-height-h4: 32px;
+  --font-height-h5: 30px;
+  --font-height-body: 26px;
+  --font-height-body-v2: 26px;
+  --font-height-button: 20px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --leading-heading: 1.2;
+  --leading-body: 1.5;
+  --leading-body-v2: 1.4;
+  --leading-button: 1;
+}
