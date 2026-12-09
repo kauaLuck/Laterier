@@ -5,6 +5,7 @@ header{
     justify-content: space-around;
     align-items: center;
     background-color: var(--color-black-v2);
+    padding: 15px 65px;
     
 }
 
@@ -12,14 +13,14 @@ header{
     display: flex;
     align-items: center;
     gap: 180px;
-    padding: 15px 65px;
 }
 
 .itens-navigation{
     display: flex;
     font-size: var(--font-size-body-v2);
-    font-weight: var(--font-height-body-v2);
+    line-height: var(--font-height-body-v2);
     font-weight: var(--weight-regular);
+    font-family: var(--font-body);
     color: var(--color-white-v2);
     gap: 43px;
 }
@@ -33,6 +34,128 @@ header{
 .header-button nav a{
     color: var(--color-white-v2);
     font-size: var(--font-size-button);
-    font-weight: var(--font-height-button);
+    line-height: var(--font-height-button);
     font-weight: var(--weight-semibold);
+    font-family: var(--font-body);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 65px;
+    padding-bottom: 248px;
+    padding-top: 190px;
+    background-image: url(../assets/image/hero-prato-autor.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-black-v2);
+    gap: 25px;
+}
+
+main h1{
+    font-size: var(--font-size-h1);
+    line-height: var(--font-height-h1);
+    font-weight: var(--weight-regular);
+    font-family: var(--font-title);
+    width: 677px;
+    color: var(--color-white-v2);
+
+}
+
+main h1 span{
+    color: var(--color-caramelo-claro);
+}
+
+main p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body-v2);
+    line-height: var(--font-height-body-v2);
+    font-weight: var(--weight-regular);
+    color: var(--color-white-v2);
+    width: 552px;
+}
+
+.hero-actions{
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary{
+    background-color: var(--color-red-v2);
+    padding: 15px 52px;
+    border-radius: 10px;
+    font-size: var(--font-size-button);
+    font-weight: var(--weight-semibold);
+    line-height: var(--font-height-button);
+    font-family: var(--font-body);
+    color: var(--color-white-v2);
+}
+
+.btn-secondary{
+    padding: 15px 52px;
+    border: 2px solid var(--color-caramelo-claro);
+    border-radius: 10px;
+    font-size: var(--font-size-button);
+    font-weight: var(--weight-semibold);
+    line-height: var(--font-height-button);
+    font-family: var(--font-body);
+    color: var(--color-white-v2);
+}
+
+.section-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background-color: var(--color-black-v2);
+    padding: 30px 65px;
+
+}
+
+.section-menu h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    line-height: var(--font-height-h2);
+    font-weight: var(--weight-medium) ;
+    color: var(--color-white-v2);
+}
+
+.section-menu h2 span{
+    color: var(--color-caramelo-claro);
+}
+
+.cart-menu{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 10px;
+}
+.cart-containar{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-white-v2);
+    width: 280px;
+    height: 390px;
+    border-radius: 10px;
+}
+
+.cart-information{
+    padding: 8px 20px;
+}
+
+.cart-containar h5{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h5);
+    line-height: var(--font-height-h5);
+    font-weight: var(--weight-medium);
+    color: var(--color-black-v2);
+}
+
+.cart-information p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body-v2);
+    font-weight: var(--weight-regular);
+    line-height: var(--font-height-body-v2);
+    color: var(--color-cinza);
+
 }
