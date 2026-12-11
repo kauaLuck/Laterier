@@ -12,24 +12,23 @@
 
     <header>
         <div class="header-navigation">
-            <img src="./src/assets/image/logo.svg" alt="Logo da empresa" aria-describedby="Logo da empresa"
-                aria-label="Logo">
-            <nav aria-describedby="Navegação Principal">
+            <a href="#">
+                <img src="./src/assets/image/logo.svg" alt="Logo L'Atelier">
+            </a>
+
+            <nav aria-label="Navegação Principal">
                 <ul class="itens-navigation">
-                    <li><a href=""></a>Conceito</li>
-                    <li><a href=""></a>Menu</li>
-                    <li><a href=""></a>Experiência</li>
-                    <li><a href=""></a>Reservas</li>
-                    <li><a href=""></a>Contato</li>
+                    <li><a href="#conceito">Conceito</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#reservas">Reservas</a></li>
+                    <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
 
             <div class="header-button">
-                <nav><a href="">Reservar Mesa</a></nav>
+                <a href="#reservas">Reservar Mesa</a>
             </div>
-
-
-
         </div>
     </header>
 
@@ -38,10 +37,13 @@
             <source src="./src/assets/video/Video-home.mp4" type="video/mp4">
         </video>
 
+
+        <div class="hero-overlay"></div>
+
         <div class="hero-content">
-            <span class="hero-kicker">匠の技 • OMAKASE & ALTA GASTRONOMIA JAPONESA</span>
+            <span class="hero-kicker">匠の技 • OMAKASE &amp; ALTA GASTRONOMIA JAPONESA</span>
             <h1>A arte da <span>alta gastronomia</span></h1>
-            <p>Assinado por <strong><span>Kauã</span></strong></p>
+            <p>Assinado por <strong>Kauã</strong></p>
         </div>
     </main>
 
@@ -307,21 +309,19 @@
         <div class="footer-container">
             <div class="footer-group footer-brand">
                 <img src="./src/assets/image/logo.svg" alt="L'ATELIER" class="footer-logo-img">
-
                 <p class="footer-brand-text">
                     Nosso Restaurante L'ATELIER dedicado à exploração dos sabores autênticos e à hospitalidade calorosa
                     e refinada. Membro da Associação de Restaurantes Sustentáveis do Brasil.
                 </p>
-
                 <div class="footer-socials">
                     <a href="#instagram" aria-label="Instagram" class="social-btn">
-                        <img src="./assets/image/icon-camera.svg" alt="">
+                        <img src="./src/assets/image/Instagram.svg" alt="ir para o Instagram do site">
                     </a>
                     <a href="#partilhar" aria-label="Partilhar" class="social-btn">
-                        <img src="./assets/image/icon-share.svg" alt="">
+                        <img src="./src/assets/image/Facebook.svg" alt="ir para facebook do site">
                     </a>
                     <a href="#website" aria-label="Website" class="social-btn">
-                        <img src="./assets/image/icon-globe.svg" alt="">
+                        <img src="./src/assets/image/Tripadvisor.svg" alt="navegar">
                     </a>
                 </div>
             </div>
@@ -344,7 +344,8 @@
 
                 <form class="newsletter-form" action="#" method="POST">
                     <input type="email" name="email" placeholder="Seu e-mail.." aria-label="Seu e-mail" required>
-                    <button type="submit" aria-label="Enviar e-mail">→</button>
+                    <button type="submit" aria-label="Enviar e-mail"><img src="./src/assets/image/arow.svg"
+                            alt=""></button>
                 </form>
             </div>
         </div>
