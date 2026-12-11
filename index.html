@@ -208,6 +208,100 @@
         </div>
     </section>
 
+    <section class="reservation-section">
+        <div class="reservation-wrapper">
+            <form class="reservation-form" action="#" method="POST">
+                <div class="form-header">
+                    <h2>Reserve Sua Mesa</h2>
+                    <p class="reservation-subtitle">
+                        Para assegurar a perfeição do menu, as reservas abrem com até 30 dias de antecedência.
+                    </p>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="data-experiencia">Data da Experiência</label>
+                        <input type="date" id="data-experiencia" name="data" value="2026-12-04" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="horario-desejado">Horário Desejado</label>
+                        <select id="horario-desejado" name="horario" required>
+                            <option value="19:30" selected>19:30 - Jantar (Salão)</option>
+                            <option value="20:30">20:30 - Jantar (Salão)</option>
+                            <option value="21:30">21:30 - Jantar (Salão)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="numero-pessoas">Número de Pessoas</label>
+                        <select id="numero-pessoas" name="pessoas" required>
+                            <option value="2" selected>2 Pessoas</option>
+                            <option value="4">4 Pessoas</option>
+                            <option value="6">6 Pessoas</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferencia-ambiente">Preferência de Ambiente</label>
+                        <select id="preferencia-ambiente" name="ambiente">
+                            <option value="salao-jardins" selected>Salão Jardins</option>
+                            <option value="balcao-chef">Balcão do Chef</option>
+                            <option value="sala-privativa">Sala Privativa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="restricoes">Restrições Alimentares ou Celebrações Especiais</label>
+                    <textarea id="restricoes" name="restricoes" rows="3" placeholder="Ex: alergia a frutos do mar, comemoração de aniversário, dieta vegetariana..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">CONFIRMAR SOLICITAÇÃO DE RESERVA</button>
+            </form>
+
+            <aside class="reservation-aside">
+                <div class="info-card">
+                    <h3>Informações</h3>
+
+                    <div class="info-block">
+                        <img src="./src/assets/image/map-pin.svg" alt="" class="info-icon">
+                        <div class="info-content">
+                            <strong>Localização</strong>
+                            <p>Rua Oscar Freire, 1140 — Jardins<br>São Paulo, SP — CEP 01426-000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <img src="./src/assets/image/watch-later.svg" alt="" class="info-icon">
+                        <div class="info-content">
+                            <strong>Horários de Atendimento</strong>
+                            <p>Almoço: Terça a Domingo — 12h às 15h30<br>Jantar: Terça a Sábado — 19h30 às 23h30</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <img src="./src/assets/image/fossify-phone.svg" alt="" class="info-icon">
+                        <div class="info-content">
+                            <strong>Contato</strong>
+                            <p>Telefone: +55 (11) 3088-4290<br>WhatsApp Reservas: +55 (11) 99824-7150<br>E-mail: reservas@auragastronomia.com.br</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-card">
+                    <a href="https://maps.google.com/?q=Rua+Oscar+Freire,+1140,+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="btn-map">
+                        Abrir no Google Maps
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    
+
 </body>
 
 </html>
