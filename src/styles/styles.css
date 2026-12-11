@@ -103,7 +103,7 @@ header{
 }
 
 .hero-content h1 span {
-    color: var(--color-red-v2);
+    color: var(--color-caramelo-claro);
 }
 
 .hero-content p {
@@ -134,7 +134,7 @@ header{
 }
 
 .section-menu h2 span{
-    color: var(--color-red-v2);
+    color: var(--color-caramelo-claro);
 }
 
 .cart-menu{
@@ -272,3 +272,276 @@ header{
   font-weight: var(--weight-regular);
   color: var(--color-white-v2);
 }
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    background-color: var(--color-black);
+}
+
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(14, 12, 13, 0.35) 0%,
+        rgba(18, 15, 17, 0.72) 45%,
+        rgba(14, 12, 13, 0.88) 100%
+    );
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 197px 65px 120px 535px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.hero-kicker {
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    line-height: var(--font-height-button);
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.08em;
+    color: var(--color-cinza);
+}
+
+.hero-content h1 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    line-height: var(--font-height-h1);
+    font-weight: var(--weight-regular);
+    color: var(--color-white-v2);
+    width: 685px;
+}
+
+.hero-content h1 span {
+    color: var(--color-caramelo-claro);
+}
+
+.hero-content p {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body-v2);
+    line-height: var(--font-height-body-v2);
+    font-weight: var(--weight-regular);
+    color: var(--color-cinza);
+    width: 559px;
+}
+
+.reservation-section {
+    background-color: var(--color-black);
+    padding: 40px 24px;
+}
+
+.reservation-wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.reservation-form,
+.info-card,
+.map-card {
+    background-color: var(--color-black-v2);
+    border: 1px solid rgba(251, 249, 247, 0.16);
+    border-radius: 14px;
+    padding: 30px 65px;
+}
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.reservation-form h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    line-height: var(--font-height-h2);
+    font-weight: var(--weight-regular);
+    color: var(--color-white-v2);
+    margin-bottom: 10px;
+}
+
+.reservation-subtitle {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body-v2);
+    line-height: var(--font-height-body-v2);
+    color: var(--color-cinza);
+    margin-bottom: 14px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--color-cinza);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    background-color: rgba(14, 12, 13, 0.85);
+    border: 1px solid rgba(251, 249, 247, 0.22);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--color-white-v2);
+    outline: none;
+    transition: border-color 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--color-caramelo-claro);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn-submit {
+    margin-top: 10px;
+    width: 100%;
+    padding: 14px 24px;
+    border-radius: 8px;
+    background-color: var(--color-cinza);
+    color: var(--color-black-v2);
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--color-red-v2);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 30, 45, 0.35);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+.reservation-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-card h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    line-height: var(--font-height-h4);
+    font-weight: var(--weight-regular);
+    color: var(--color-white-v2);
+    margin-bottom: 6px;
+}
+
+.info-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.info-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-content strong {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-white-v2);
+}
+
+.info-content p {
+    font-family: var(--font-body);
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-cinza);
+}
+
+.map-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 170px;
+}
+
+.btn-map {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background-color: #1f1f1f;
+    color: var(--color-white-v2);
+    border: 1px solid rgba(251, 249, 247, 0.25);
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: var(--weight-semibold);
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-map:hover {
+    background-color: #2c2c2c;
+    border-color: var(--color-caramelo-claro);
+    transform: translateY(-2px);
+}
+
