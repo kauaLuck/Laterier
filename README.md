@@ -1,6 +1,6 @@
 <!-- MODELO PROJETO FINALIZADO -->
 <h1 align="center"> 
-	  🚀✅ L'aterier - Concluído ✅🚀
+	   L'aterier - Concluído 
 </h1>
 
 <!-- ---------------------------------------------------------------------- -->
@@ -40,7 +40,7 @@ O L'atarier é um projeto desenvolvido durante meus estudos em Front-end com o o
 ---
 
 <!-- EXEMPLO DE LAYOUT: -->
-## 🎨 Layout
+##  Layout
 ![Web1]()
 
 ---
@@ -48,7 +48,7 @@ O L'atarier é um projeto desenvolvido durante meus estudos em Front-end com o o
 <!-- ---------------------------------------------------------------------- -->
 
 <!-- MODELO DE COMO EXECUTAR O PROJETO -->
-## 🚀 Como executar o projeto
+##  Como executar o projeto
 
 1 - Baixar o Projeto <br>
 2 - Executar o arquivo index.html
@@ -65,7 +65,7 @@ Um editor para trabalhar com o código como [VSCode](https://code.visualstudio.c
 <!-- ---------------------------------------------------------------------- -->
 
 <!-- MODELO DE TECNOLOGIAS -->
-## 🛠 Tecnologias
+##  Tecnologias
 
 As seguintes ferramentas foram usadas na construção do projeto:
 
@@ -82,7 +82,7 @@ As seguintes ferramentas foram usadas na construção do projeto:
 <!-- ---------------------------------------------------------------------- -->
 
 <!-- MODELO DE COMO CONTRIBUIR PARA O PROJETO -->
-## 💪 Como contribuir para o projeto
+##  Como contribuir para o projeto
 
 1. Faça um **fork** do projeto.
 2. Crie uma nova branch com as suas alterações: `git checkout -b my-feature`
@@ -95,11 +95,11 @@ As seguintes ferramentas foram usadas na construção do projeto:
 <!-- ---------------------------------------------------------------------- -->
 
 <!-- MODELO DE AUTOR-->
-## 🦸 Autor
+##  Autor
 
 <a href="">
 Kauã Rodrigues Vieira</a>
  <br />
  
-> 🔗 **Acesse o projeto online:**
+>  **Acesse o projeto online:**
 ---
